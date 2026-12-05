@@ -1,6 +1,6 @@
 # Chenghao Xiang (项承昊)
 
-<img src="./profile.jpg" alt="Portrait of Chenghao Xiang" width="160">
+<img src="./profile.jpg" alt="Portrait of Chenghao Xiang" width="180">
 
 Department of Mathematics, Shanghai University
 
