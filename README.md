@@ -2,8 +2,6 @@
 
 <img src="./profile.jpg" alt="Portrait of Chenghao Xiang" width="180">
 
-Department of Mathematics, Shanghai University
-
 I defended my Ph.D. dissertation in Applied Mathematics at Shanghai University in November 2026. My doctoral advisor was Professor Fayou Zhao.
 
 - Email1: [chenghaoxiang@shu.edu.cn](mailto:chenghaoxiang@shu.edu.cn)
