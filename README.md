@@ -9,7 +9,7 @@ I defended my Ph.D. dissertation in Applied Mathematics at Shanghai University i
 - ORCID: [0009-0001-4001-455X](https://orcid.org/0009-0001-4001-455X)
 - [Curriculum Vitae](./ncv.pdf)
 
-Last updated: December 3, 2026.
+Last updated: December 8, 2026.
 
 <!-- academic-profile-end --> 
 
@@ -65,6 +65,12 @@ of Kantorovich type (in Chinese)](https://journal.ccnu.edu.cn/zk/CN/Y2023/V57/I2
 
 - **November 21, 2024** · Seminario de Análisis Matemático y Matemática Aplicada, Complutense University of Madrid, Madrid, Spain. “Sharp Constants for Fractional Hardy–Littlewood Maximal Operators on Finite Graphs.”
 - **October 31, 2024** · Seminario de Doctorandos, Complutense University of Madrid, Madrid, Spain. “Sharp Constants for Fractional Hardy–Littlewood Maximal Operators on Finite Graphs.”
+
+## Grants and Fellowships
+
+- **NSFC No. 11971295**: Some Problems on the Generalized Spherical Means; National Natural Science Foundation of China; PI: Fayou Zhao, Shanghai University; starts: January 2020;  ends: December 2023; grant amount: RMB 520000; Type of participation: researcher. 
+- **CSC No. 202306890067**: China Scholarship Council Scholarship for Visiting PhD Students; China Scholarship Council; Individual scholarship, Shanghai University; starts: November 2023; ends: November 2024; Total scholarship awarded: €16200; Type of participation: scholarship recipient.
+
 
 
 ## Teaching Experience
