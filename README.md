@@ -22,16 +22,20 @@ My current work includes sharp constants for fractional Hardy-Littlewood maximal
 
 ## Publications and Preprints
 
+
+### Preprints
+
+- Chenghao Xiang and Fayou Zhao. [Fractional Triangular Maximal Operators on Locally Finite Trees](https://arxiv.org/abs/2611.31845v1). arXiv:2611.31845, 2026.
+- Chenghao Xiang and Fayou Zhao. [Sharp Poincaré–Wirtinger Inequalities on Finite Graphs](https://arxiv.org/abs/2611.31854v1). arXiv:2611.31854, 2026.
+
+
 ### Journal Article
 
 - Chenghao Xiang and Fayou Zhao. [Sharp constants for fractional Hardy–Littlewood maximal operators on finite graphs](https://doi.org/10.1515/forum-2024-0406). *Forum Math.* 38(2), 411–434, 2026.
 - Chenghao Xiang and Yi Zhao. [Estimates for the quasi-interpolation neural network operators
 of Kantorovich type (in Chinese)](https://journal.ccnu.edu.cn/zk/CN/Y2023/V57/I2/195). *J. Cent. China Norm. Univ. Nat. Sci.* 57(2), 195-200, 2023.
 
-### Preprints
 
-- Chenghao Xiang and Fayou Zhao. [Fractional Triangular Maximal Operators on Locally Finite Trees](https://arxiv.org/abs/2611.31845v1). arXiv:2611.31845, 2026.
-- Chenghao Xiang and Fayou Zhao. [Sharp Poincaré–Wirtinger Inequalities on Finite Graphs](https://arxiv.org/abs/2611.31854v1). arXiv:2611.31854, 2026.
 
 ## Education 
 
