@@ -57,8 +57,8 @@ of Kantorovich type (in Chinese)](https://journal.ccnu.edu.cn/zk/CN/Y2023/V57/I2
 - **November 2023** · Harmonic Analysis Workshop, Shanghai University, Shanghai, China. **Organizing committee member and oral presenter.** Talk — “Sharp Constants for Fractional Hardy–Littlewood Maximal Operators on Finite Graphs.”
 - **June 2023** · Workshop for Young Scholars in Analysis and PDEs, Fudan University, Shanghai, China. Attended.
 - **March 2023** · Conference on Harmonic Analysis and Its Applications, Zhejiang University of Technology, Hangzhou, China. Attended.
-- **November 2022** · Workshop on Harmonic Analysis and Its Applications, Shandong University of Science and Technology, Qingdao, China. Attended online.
-- **June 2022** · Xi’an Workshop on Harmonic Analysis and Approximation Theory, Northwestern Polytechnical University, Xi’an, China. Attended online.
+- **November 2022** · Workshop on Harmonic Analysis and Its Applications, Shandong University of Science and Technology (online), Qingdao, China. Attended.
+- **June 2022** · Xi’an Workshop on Harmonic Analysis and Approximation Theory (online), Northwestern Polytechnical University, Xi’an, China. Attended.
 - **November 2019** · Conference on Approximation Theory and Its Applications, Hubei University, Wuhan, China. Attended.
 
 ## Seminar Talks
